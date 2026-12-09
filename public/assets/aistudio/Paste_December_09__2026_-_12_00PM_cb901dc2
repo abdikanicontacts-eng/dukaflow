@@ -1,0 +1,1321 @@
+# DUKAFLOW — ULTIMATE FULL-STACK APPLICATION DEVELOPMENT MASTER PROMPT
+
+## 1. PROJECT IDENTITY
+
+Build a complete, production-ready, multilingual business management platform called **DUKAFLOW**.
+
+**Product name:** DukaFlow  
+**Tagline:** Track. Sell. Grow.  
+**Founder:** Abdikani Mohamed Abdille  
+**Product category:** Business Management System (BMS), Point of Sale (POS), Inventory Management, Retail Management and Business Analytics.
+
+**Mission:**
+
+Help small businesses manage their daily operations digitally through affordable, simple, intelligent and accessible technology.
+
+**Vision:**
+
+To become a trusted digital business management platform for small businesses across Africa and eventually worldwide.
+
+**Core philosophy:**
+
+Small business owners should be able to manage their entire business from one platform without needing expensive software or advanced technical knowledge.
+
+This must be a real, working software application, not a static prototype, landing page, UI demonstration or collection of nonfunctional screens.
+
+---
+
+# 2. PRODUCT OBJECTIVE
+
+Create an all-in-one business management system that enables business owners to:
+
+- Register and manage their businesses.
+- Manage products and inventory.
+- Record and process sales.
+- Operate a professional Point of Sale system.
+- Manage customers and suppliers.
+- Track customer debts and repayments.
+- Manage business expenses.
+- Calculate revenue and profit.
+- Generate professional receipts and invoices.
+- Monitor business performance.
+- Manage employees and permissions.
+- Receive important business notifications.
+- Generate and export business reports.
+- Access their businesses from computers, tablets and smartphones.
+- Use the application in multiple languages.
+- Continue essential operations during internet interruptions and synchronize data when connectivity returns.
+
+Every feature must be connected to actual application logic and persistent database operations.
+
+---
+
+# 3. TECHNOLOGY STACK
+
+Use a modern, maintainable and scalable architecture.
+
+### Frontend
+- React
+- TypeScript
+- Vite
+- Tailwind CSS
+- Shadcn/UI
+- Lucide icons
+- React Router
+- TanStack Query
+- React Hook Form
+- Zod validation
+- Recharts for analytics
+
+### Backend
+- Python FastAPI
+- REST API architecture
+- Pydantic validation
+- SQLAlchemy
+- Alembic database migrations
+
+### Database and infrastructure
+- Supabase PostgreSQL
+- Supabase Authentication
+- Supabase Storage
+- Row Level Security
+- Secure backend environment variables
+
+### Additional technologies
+- Progressive Web App (PWA)
+- Service workers
+- IndexedDB for approved offline operations
+- QR code generation
+- PDF generation
+- CSV and Excel exports
+- Automated testing
+- GitHub integration
+
+Use compatible versions and document all dependencies.
+
+Do not introduce unnecessary technologies or duplicate backend architectures.
+
+The backend must own sensitive business operations and enforce authorization. Never expose secret keys in frontend code.
+
+---
+
+# 4. MULTILINGUAL SYSTEM — GLOBAL LANGUAGE SUPPORT
+
+This is one of the most important features.
+
+DukaFlow must be a genuinely multilingual application, not an English application with a few translated buttons.
+
+Create a comprehensive internationalization system (i18n).
+
+### Initial supported languages
+
+Implement the following languages:
+
+1. English
+2. Somali
+3. Swahili (Kiswahili)
+4. Arabic
+5. French
+6. Spanish
+7. Portuguese
+8. German
+9. Chinese (Simplified)
+10. Chinese (Traditional)
+11. Hindi
+12. Urdu
+13. Turkish
+14. Indonesian
+15. Malay
+16. Amharic
+17. Oromo
+18. Hausa
+19. Yoruba
+20. Igbo
+21. Zulu
+22. Kinyarwanda
+23. Luganda
+24. Italian
+25. Dutch
+26. Japanese
+27. Korean
+28. Bengali
+29. Persian (Farsi)
+30. Russian
+
+Design the language system so more languages can be added without rewriting the application.
+
+### Language functionality
+
+- Provide a language selector during registration.
+- Provide a language selector in Settings.
+- Allow users to switch languages instantly.
+- Persist language preferences.
+- Translate every interface section.
+- Translate navigation, buttons, forms, notifications, validation messages, reports, receipts and system messages.
+- Support proper pluralization, numbers and dates.
+- Support locale-specific currency formatting.
+- Support Arabic, Urdu and Persian right-to-left layouts.
+- Automatically adjust text direction.
+- Preserve layout quality across different scripts.
+- Provide translated onboarding and help content.
+
+Do not translate programming code, database identifiers or API field names.
+
+Use professional translation dictionaries rather than scattered hardcoded strings.
+
+Never display untranslated translation keys to users.
+
+Where professional translations are unavailable, use clearly identified fallback translations instead of pretending that a translation has been verified.
+
+Allow the system to add more languages later.
+
+---
+
+# 5. USER AUTHENTICATION AND ACCOUNT MANAGEMENT
+
+Create a complete authentication system.
+
+### Registration
+- Full name
+- Email address
+- Phone number
+- Password
+- Confirm password
+- Preferred language
+- Country
+- Terms and conditions acceptance
+
+### Login
+- Email or supported phone login
+- Password
+- Remember session securely
+- Forgot password
+- Password reset
+- Email verification
+- Logout
+
+### Account management
+- User profile
+- Profile photograph
+- Change password
+- Change email
+- Change phone
+- Language preferences
+- Notification preferences
+- Account security settings
+- Account deletion request
+
+Use Supabase Auth securely.
+
+Never implement fake login functionality.
+
+---
+
+# 6. BUSINESS ONBOARDING AND MANAGEMENT
+
+After registration, guide the user through creating their business.
+
+### Business information
+- Business name
+- Business logo
+- Business description
+- Business category
+- Owner name
+- Business phone
+- Business email
+- Country
+- City
+- Business address
+- Currency
+- Tax settings
+- Preferred language
+- Receipt information
+
+### Supported business categories
+
+- Retail shops
+- Mini-markets
+- Grocery stores
+- Clothing stores
+- Electronics shops
+- Pharmacies
+- Hardware stores
+- Restaurants
+- Cafes
+- Beauty shops
+- Wholesale businesses
+- General trading
+- Stationery shops
+- Mobile phone shops
+- Other businesses
+
+Allow owners to create and manage multiple businesses under one account.
+
+Every business must have separate products, customers, sales, expenses, employees and reports.
+
+A user must never access another business's private information without authorization.
+
+---
+
+# 7. MAIN APPLICATION DASHBOARD
+
+Create a professional business dashboard.
+
+Display actual database information.
+
+### Dashboard statistics
+- Total sales today
+- Total sales this week
+- Total sales this month
+- Total revenue
+- Estimated gross profit
+- Estimated net profit
+- Total expenses
+- Total products
+- Total inventory value
+- Low-stock products
+- Outstanding customer debts
+- Total customers
+- Recent transactions
+
+### Dashboard charts
+- Daily sales chart
+- Weekly sales chart
+- Monthly sales chart
+- Revenue versus expenses
+- Profit trends
+- Top-selling products
+- Best-performing categories
+- Payment method breakdown
+
+### Dashboard functionality
+- Date filters
+- Custom date ranges
+- Business selection
+- Refresh data
+- Export summaries
+- Responsive charts
+- Useful empty states for new businesses
+
+Never invent dashboard numbers.
+
+When no records exist, display zero values and helpful onboarding instructions.
+
+---
+
+# 8. PRODUCT AND INVENTORY MANAGEMENT
+
+Build a complete inventory management module.
+
+### Product creation
+- Product name
+- Product image
+- SKU
+- Barcode
+- Description
+- Category
+- Brand
+- Unit of measurement
+- Purchase price
+- Selling price
+- Wholesale price
+- Current stock
+- Minimum stock level
+- Maximum stock level
+- Supplier
+- Expiry date where applicable
+
+### Product operations
+- Add product
+- Edit product
+- Delete product with appropriate safeguards
+- Search products
+- Filter products
+- Sort products
+- View product details
+- Duplicate product
+- Import products from CSV
+- Export products
+- Bulk stock adjustment
+
+### Inventory management
+- Automatic stock deduction after completed sales
+- Stock addition after purchases
+- Stock adjustment
+- Stock transfer between locations
+- Stock return
+- Damaged stock recording
+- Expired stock recording
+- Inventory movement history
+- Stock valuation
+- Low-stock notifications
+- Out-of-stock notifications
+
+### Barcode functionality
+- Barcode scanning using supported device cameras
+- Search by barcode
+- Generate printable barcodes
+- Product label printing
+
+Maintain a complete inventory movement history.
+
+Never allow inventory changes without recording the reason and transaction.
+
+---
+
+# 9. POINT OF SALE (POS) SYSTEM
+
+Create a professional, fast and easy-to-use POS system.
+
+The POS is a core feature and must work properly on desktop, tablets and smartphones.
+
+### POS interface
+- Product search
+- Product categories
+- Product image grid
+- Barcode scanner
+- Shopping cart
+- Quantity adjustment
+- Remove products
+- Discounts
+- Tax calculations
+- Subtotal
+- Final total
+
+### Payment methods
+- Cash
+- M-Pesa
+- Bank transfer
+- Card
+- Mobile money
+- Credit sale
+- Split payment
+
+Payment methods must be configurable by business and country.
+
+Do not pretend that an M-Pesa, card or bank payment has been received unless the relevant payment has been confirmed by an actual provider integration or verified manually by an authorized user.
+
+### Checkout
+- Select customer
+- Add new customer
+- Select payment method
+- Complete transaction
+- Calculate change
+- Record payment
+- Update stock
+- Save sale
+- Generate receipt
+
+All checkout operations must be handled safely and consistently.
+
+Use database transactions to ensure that sales, payments and inventory movements cannot become inconsistent.
+
+Prevent duplicate sales caused by accidental repeated submissions.
+
+### Receipts
+Generate professional receipts containing:
+
+- Business name
+- Business logo
+- Business contact details
+- Receipt number
+- Transaction date
+- Product names
+- Quantities
+- Unit prices
+- Discounts
+- Taxes
+- Total amount
+- Amount paid
+- Remaining balance
+- Payment method
+- Thank-you message
+
+Allow receipts to be printed, downloaded as PDF or shared through supported device sharing functionality.
+
+Receipts must support the selected business language and currency.
+
+---
+
+# 10. SALES MANAGEMENT
+
+Create a dedicated sales management section.
+
+Features:
+
+- View all sales
+- Search transactions
+- Filter by date
+- Filter by employee
+- Filter by payment method
+- View transaction details
+- Print receipts
+- Download receipts
+- Cancel or void sales with proper permissions
+- Record refunds
+- Process returns
+- Track partial payments
+- View sales history
+
+Maintain a complete audit trail.
+
+Never delete completed financial transactions without preserving the required accounting history.
+
+---
+
+# 11. CUSTOMER MANAGEMENT AND DEBT TRACKING
+
+Build a complete customer management module.
+
+### Customer profiles
+- Full name
+- Phone number
+- Email
+- Address
+- Customer category
+- Notes
+- Registration date
+
+### Customer functionality
+- Add customer
+- Edit customer
+- Delete customer when safe
+- View purchase history
+- View outstanding balance
+- View payments
+- Search customers
+- Export customer records
+
+### Debt management
+
+Allow customers to purchase goods on credit.
+
+Record:
+
+- Original sale amount
+- Amount paid
+- Outstanding amount
+- Payment dates
+- Payment history
+- Due dates
+- Notes
+- Responsible employee
+
+### Repayments
+- Full repayment
+- Partial repayment
+- Multiple repayments
+- Payment receipt
+- Outstanding balance updates
+- Overdue debt alerts
+
+Calculate customer balances automatically.
+
+Do not count a credit sale as cash received.
+
+---
+
+# 12. SUPPLIER AND PURCHASE MANAGEMENT
+
+Create a complete supplier module.
+
+### Supplier information
+- Supplier name
+- Contact person
+- Phone
+- Email
+- Address
+- Business notes
+
+### Purchase management
+- Create purchase orders
+- Record stock purchases
+- Add purchased products
+- Purchase quantities
+- Purchase prices
+- Record supplier invoices
+- Record supplier payments
+- Track unpaid supplier balances
+- View purchase history
+- Track supplier returns
+
+Completed purchases should update inventory automatically.
+
+---
+
+# 13. EXPENSE MANAGEMENT
+
+Build a complete expense tracking system.
+
+### Expense categories
+- Rent
+- Electricity
+- Water
+- Transport
+- Salaries
+- Internet
+- Packaging
+- Maintenance
+- Marketing
+- Other expenses
+
+### Expense records
+- Expense title
+- Category
+- Amount
+- Date
+- Payment method
+- Description
+- Receipt attachment
+- Employee responsible
+
+Features:
+- Add expenses
+- Edit expenses
+- View expense history
+- Filter expenses
+- Upload expense receipts
+- Export expenses
+- Expense summaries
+
+Expenses must contribute correctly to financial reporting.
+
+---
+
+# 14. FINANCIAL MANAGEMENT AND PROFIT CALCULATIONS
+
+Create accurate financial calculations.
+
+### Financial metrics
+
+Revenue:
+Total value of completed sales, excluding separately accounted taxes where appropriate.
+
+Cost of Goods Sold:
+The recorded cost of products sold.
+
+Gross Profit:
+Net sales revenue minus cost of goods sold.
+
+Operating Expenses:
+Business expenses recorded in the system.
+
+Estimated Net Profit:
+Gross profit minus applicable operating expenses.
+
+Customer Debt:
+Outstanding credit balances.
+
+Supplier Debt:
+Outstanding supplier payment obligations.
+
+Inventory Value:
+Current stock multiplied by its appropriate recorded cost basis.
+
+### Financial reports
+- Daily financial report
+- Weekly report
+- Monthly report
+- Annual report
+- Profit and loss report
+- Cash flow summary
+- Expense report
+- Sales report
+- Inventory valuation report
+- Customer debt report
+- Supplier balance report
+
+Use consistent accounting definitions.
+
+Clearly distinguish revenue, cash collected, credit sales, profit and outstanding debt.
+
+Allow tax treatment and financial reporting rules to be configured according to the business's jurisdiction.
+
+Do not claim that the system automatically satisfies every country's tax or accounting requirements.
+
+---
+
+# 15. EMPLOYEE AND STAFF MANAGEMENT
+
+Allow business owners to add employees.
+
+### Roles
+
+**Owner**
+- Full business access
+- Financial reports
+- Business settings
+- Employee management
+- Permissions
+
+**Manager**
+- Manage products
+- Manage sales
+- Manage customers
+- View permitted reports
+- Manage inventory
+
+**Cashier**
+- POS access
+- Record sales
+- View permitted products
+- Print receipts
+
+**Inventory Manager**
+- Manage stock
+- Record stock adjustments
+- Manage product information
+
+**Accountant**
+- Financial records
+- Expenses
+- Financial reports
+- Payment records
+
+### Employee features
+- Invite employees
+- Assign roles
+- Configure permissions
+- Activate and deactivate accounts
+- Track employee activities
+- Sales by employee
+- Employee activity history
+
+Enforce permissions in the backend and database, not only in the frontend.
+
+---
+
+# 16. MULTI-BRANCH MANAGEMENT
+
+Allow businesses to operate multiple locations.
+
+Features:
+- Create branches
+- Branch profiles
+- Branch-specific inventory
+- Branch-specific employees
+- Branch sales
+- Branch expenses
+- Transfer inventory between branches
+- Compare branch performance
+- Consolidated business reporting
+
+Only users with appropriate permissions may access branch information.
+
+---
+
+# 17. REPORTS AND ANALYTICS
+
+Create a comprehensive reporting system.
+
+### Reports
+- Sales by day
+- Sales by week
+- Sales by month
+- Sales by employee
+- Sales by product
+- Sales by category
+- Profit and loss
+- Inventory status
+- Low-stock products
+- Customer balances
+- Supplier balances
+- Expenses
+- Payment methods
+- Branch comparisons
+
+### Reporting features
+- Date filters
+- Custom date ranges
+- PDF export
+- Excel export
+- CSV export
+- Printable reports
+- Charts and graphs
+- Searchable tables
+
+All reports must use actual database records and accurate calculations.
+
+---
+
+# 18. NOTIFICATIONS AND ALERTS
+
+Create an in-app notification system.
+
+Notifications include:
+
+- Low stock
+- Out of stock
+- New sale
+- Completed purchase
+- Customer debt overdue
+- Supplier payment due
+- Expense recorded
+- Employee invitation
+- Important account activity
+
+Provide notification settings.
+
+Support optional email notifications and push notifications when properly configured.
+
+Do not send fake notifications.
+
+---
+
+# 19. OFFLINE FUNCTIONALITY
+
+Offline support is essential for businesses with unreliable internet connections.
+
+Build DukaFlow as an installable PWA.
+
+### Offline functionality
+- Install on Android and supported desktop devices
+- Cache the application shell
+- Allow authorized offline access where securely implemented
+- Allow selected inventory information to be available offline
+- Support offline sale drafts
+- Queue supported offline transactions
+- Synchronize queued transactions when internet returns
+- Display connection status
+- Display synchronization status
+- Show failed synchronization operations
+
+### Data integrity
+
+Use IndexedDB for approved offline records.
+
+Every queued transaction must have a unique identifier.
+
+Prevent duplicate submissions.
+
+Handle synchronization conflicts explicitly.
+
+Do not silently overwrite newer stock or financial information.
+
+Never cache passwords, authentication tokens or sensitive business data in insecure public storage.
+
+Clearly identify which features require an internet connection.
+
+---
+
+# 20. INTERNATIONAL CURRENCY SUPPORT
+
+Support multiple currencies.
+
+Initial currencies:
+
+- KES — Kenyan Shilling
+- USD — US Dollar
+- EUR — Euro
+- GBP — British Pound
+- SOS — Somali Shilling
+- TZS — Tanzanian Shilling
+- UGX — Ugandan Shilling
+- ETB — Ethiopian Birr
+- RWF — Rwandan Franc
+- NGN — Nigerian Naira
+- GHS — Ghanaian Cedi
+- ZAR — South African Rand
+- AED — UAE Dirham
+- SAR — Saudi Riyal
+- INR — Indian Rupee
+
+Allow more currencies to be added.
+
+Features:
+- Currency selection during business setup
+- Currency-specific formatting
+- Configurable decimal precision
+- Currency-aware receipts
+- Currency-aware reports
+
+Each business should have a primary operating currency.
+
+If multiple currencies are supported in transactions, record the original currency, amount and applicable exchange rate. Never silently combine different currencies.
+
+---
+
+# 21. PAYMENT INTEGRATIONS
+
+Design an extensible payment integration architecture.
+
+Potential integrations:
+
+- M-Pesa
+- Airtel Money
+- MTN Mobile Money
+- Stripe
+- PayPal
+- Bank payment integrations
+
+Support payment provider configuration by country.
+
+IMPORTANT:
+
+Do not simulate successful payments.
+
+Payment confirmation must come from a verified provider callback, authenticated API response or clearly identified manual confirmation by an authorized employee.
+
+Store payment references and transaction status.
+
+Provide secure webhook handling and idempotency protection.
+
+Actual provider credentials and merchant onboarding must be configured separately.
+
+---
+
+# 22. SECURITY AND PRIVACY
+
+Security is mandatory.
+
+Implement:
+
+- Secure authentication
+- Role-based access control
+- Business-level data isolation
+- PostgreSQL Row Level Security
+- Backend authorization
+- Input validation
+- SQL injection protection
+- Secure password handling through the authentication provider
+- HTTPS in production
+- Secure file uploads
+- File size and type validation
+- Audit logs
+- Rate limiting
+- Secure session management
+- Database backups
+- Account recovery
+- Appropriate data retention controls
+
+Never expose:
+- Database passwords
+- Supabase service-role keys
+- API secrets
+- Private authentication tokens
+
+Never trust frontend-supplied business IDs or employee roles without backend authorization.
+
+---
+
+# 23. USER INTERFACE AND DESIGN
+
+Design DukaFlow as a professional international SaaS product.
+
+### Brand identity
+
+Primary colors:
+- Navy blue
+- Royal blue
+- Purple accents
+- Cyan accents
+- White
+- Light gray
+
+Use a clean, professional visual identity.
+
+### Desktop layout
+- Sidebar navigation
+- Top navigation bar
+- Business selector
+- Notification center
+- User profile
+- Dashboard content
+- Data tables
+- Charts and reports
+
+### Mobile layout
+- Responsive navigation
+- Mobile-friendly POS
+- Touch-friendly controls
+- Mobile product management
+- Responsive tables
+- Easy-to-use forms
+- Mobile dashboard cards
+- Installable PWA experience
+
+### Design principles
+- Professional
+- Modern
+- Fast
+- Accessible
+- Easy to understand
+- Consistent
+- Minimal unnecessary complexity
+
+Avoid overcrowded dashboards.
+
+Use clear labels and understandable icons.
+
+Include:
+- Loading states
+- Error states
+- Empty states
+- Success messages
+- Confirmation dialogs
+- Form validation
+- Accessible keyboard navigation
+
+Every button must perform its advertised action.
+
+---
+
+# 24. SETTINGS AND CONFIGURATION
+
+Build a comprehensive settings area.
+
+Include:
+
+- Business profile
+- Business logo
+- Language
+- Currency
+- Date format
+- Time zone
+- Tax settings
+- Receipt settings
+- Payment methods
+- Inventory settings
+- Notification settings
+- Employee permissions
+- Branch management
+- Security settings
+- Backup and export settings
+- Account settings
+
+Settings must be saved persistently.
+
+---
+
+# 25. ADMINISTRATION SYSTEM
+
+Create a separate platform administration system.
+
+Platform administrators should be able to:
+
+- View registered businesses
+- Manage platform users
+- View platform-level usage statistics
+- Manage subscriptions
+- Configure supported languages
+- Manage platform announcements
+- Manage support requests
+- Monitor system health
+
+Platform administration must be isolated from ordinary business-owner accounts.
+
+Do not create a publicly accessible administrator account or hardcoded administrator password.
+
+Use secure administrator provisioning.
+
+---
+
+# 26. SUBSCRIPTION AND BUSINESS MODEL
+
+DukaFlow will use a freemium subscription model.
+
+### FREE PLAN
+
+- One business
+- Basic inventory
+- Product management
+- Basic POS
+- Basic sales history
+- Basic dashboard
+- Limited reports
+
+### PREMIUM PLAN
+
+- Advanced reports
+- Customer debt management
+- Supplier management
+- Low-stock alerts
+- Cloud backup features
+- Multiple employees
+- Multiple branches
+- Advanced analytics
+- Additional exports
+- Priority support
+
+### Initial pricing concept
+
+KES 300–500 per month, depending on the selected plan.
+
+Build subscription management so pricing can be changed without modifying application code.
+
+Include:
+- Subscription status
+- Plan comparison
+- Upgrade and downgrade
+- Renewal date
+- Trial configuration
+- Payment history
+- Grace period
+- Cancellation
+
+Do not activate paid subscriptions based solely on a frontend button.
+
+Use verified payment confirmation.
+
+Allow the platform administrator to configure plans and limits.
+
+---
+
+# 27. HELP AND CUSTOMER SUPPORT
+
+Create a help center.
+
+Features:
+- Getting started guide
+- Product tutorials
+- POS tutorials
+- Inventory tutorials
+- Financial reports guide
+- Frequently asked questions
+- Contact support
+- Bug reporting
+- Feature requests
+
+Make help content multilingual.
+
+---
+
+# 28. DATABASE ARCHITECTURE
+
+Design a properly normalized relational database.
+
+Include tables for:
+
+- profiles
+- businesses
+- business_members
+- business_invitations
+- branches
+- products
+- product_categories
+- product_variants
+- suppliers
+- customers
+- sales
+- sale_items
+- payments
+- refunds
+- purchases
+- purchase_items
+- expenses
+- expense_categories
+- inventory_movements
+- stock_transfers
+- customer_payments
+- supplier_payments
+- employees
+- notifications
+- audit_logs
+- subscriptions
+- subscription_plans
+- payment_integrations
+- business_settings
+- language_preferences
+
+Add any additional tables needed for a sound implementation.
+
+### Database requirements
+
+- UUID primary keys
+- Foreign key relationships
+- Appropriate indexes
+- Created and updated timestamps
+- Appropriate numeric precision for money
+- Database constraints
+- Transaction-safe financial operations
+- Business ownership relationships
+- Row Level Security
+- Soft deletion where appropriate
+- Migration files
+- Data validation
+
+All business data must be isolated by business membership and permissions.
+
+---
+
+# 29. APPLICATION TESTING
+
+Do not consider the project finished merely because the interface renders.
+
+Create actual tests.
+
+### Authentication testing
+- Registration
+- Login
+- Logout
+- Password recovery
+- Unauthorized access
+
+### Inventory testing
+- Add product
+- Edit product
+- Delete product
+- Stock adjustment
+- Low-stock alert
+- Inventory movement history
+
+### POS testing
+- Add products to cart
+- Calculate totals
+- Apply discounts
+- Complete sale
+- Update stock
+- Generate receipt
+- Prevent duplicate transactions
+
+### Financial testing
+- Calculate revenue
+- Calculate cost of goods sold
+- Calculate gross profit
+- Calculate net profit
+- Record expenses
+- Calculate customer debts
+- Record repayments
+
+### Security testing
+- Business A cannot access Business B data.
+- Cashiers cannot access owner-only financial settings.
+- Unauthorized users cannot modify business records.
+- Invalid transactions are rejected.
+
+### Interface testing
+- Desktop
+- Tablet
+- Android mobile
+- Responsive navigation
+- Language switching
+- Right-to-left layouts
+
+Include unit tests, API integration tests and end-to-end tests.
+
+Use realistic test fixtures only in isolated test environments, never as fake production business records.
+
+---
+
+# 30. DEPLOYMENT AND PRODUCTION
+
+Prepare DukaFlow for real-world deployment.
+
+### Deployment requirements
+- Production build
+- Environment configuration
+- Database migrations
+- Supabase setup
+- Backend deployment
+- Frontend deployment
+- HTTPS
+- PWA configuration
+- Domain configuration instructions
+- Error monitoring
+- Backup procedures
+
+Provide complete deployment documentation.
+
+Potential hosting options:
+- Vercel
+- Netlify
+- Cloudflare Pages
+- Render
+- Supabase
+
+Choose compatible hosting based on the architecture and available free tiers.
+
+Do not assume every service will remain free.
+
+---
+
+# 31. DEVELOPMENT AND DELIVERY RULES
+
+These rules are mandatory.
+
+1. Build an actual full-stack application.
+2. Do not create only a frontend prototype.
+3. Do not use fake authentication.
+4. Do not replace database operations with localStorage.
+5. Do not use fake sales or financial statistics.
+6. Do not create buttons that do nothing.
+7. Do not claim integrations are connected when they are not.
+8. Do not expose secret credentials.
+9. Do not leave important screens as empty placeholders.
+10. Do not compromise business data isolation.
+11. Do not ignore errors.
+12. Do not silently fail when saving data.
+13. Do not remove existing working features when adding new ones.
+14. Keep the code maintainable and documented.
+15. Test each major module before declaring it complete.
+
+If a third-party integration requires credentials, clearly explain the setup requirements.
+
+If the AI development environment cannot implement the entire system in one generation, develop it through controlled, connected stages while preserving the same architecture and requirements.
+
+Never claim an unfinished module is complete.
+
+---
+
+# 32. FINAL DELIVERABLES
+
+Deliver:
+
+1. Complete frontend source code.
+2. Complete backend source code.
+3. Database schema.
+4. SQL migration files.
+5. Authentication implementation.
+6. Security policies.
+7. Multilingual translation files.
+8. Responsive web application.
+9. Installable PWA.
+10. POS system.
+11. Inventory management.
+12. Sales management.
+13. Customer and supplier management.
+14. Debt tracking.
+15. Expense management.
+16. Financial reports.
+17. Employee management.
+18. Multi-business and multi-branch support.
+19. Automated tests.
+20. README documentation.
+21. Environment variable example file.
+22. Installation instructions.
+23. Deployment instructions.
+
+The application must be runnable locally and prepared for production deployment.
+
+---
+
+# 33. FINAL PRODUCT STANDARD
+
+The finished DukaFlow application should feel like a professional commercial SaaS product.
+
+It should be simple enough for a small grocery shop owner to understand, powerful enough to manage a growing retail business, and flexible enough to serve different countries and languages.
+
+A business owner should be able to:
+
+1. Register an account.
+2. Create their business.
+3. Choose their language.
+4. Add products.
+5. Manage inventory.
+6. Make real sales.
+7. Print receipts.
+8. Track customers and debts.
+9. Record expenses.
+10. See accurate financial reports.
+11. Manage employees.
+12. Access their business on a smartphone or computer.
+
+Every operation must work with real application logic and persistent data.
+
+**PROJECT NAME: DUKAFLOW**
+
+**TRACK. SELL. GROW.**
+
+**Founder: Abdikani Mohamed Abdille**
+
+Build DukaFlow as a real, secure, scalable, multilingual business management platform that can serve small businesses across Africa and around the world.

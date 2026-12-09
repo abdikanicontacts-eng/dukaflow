@@ -1,0 +1,6 @@
+{
+  "name": "DukaFlow — Track. Sell. Grow.",
+  "description": "Multilingual Business Management System, Point of Sale (POS), Inventory, Debt Tracking, and Financial Analytics platform for small businesses.",
+  "requestFramePermissions": ["camera"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

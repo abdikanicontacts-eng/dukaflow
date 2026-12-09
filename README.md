@@ -1,12 +1,15 @@
-# DukaFlow — Business Management, POS & Inventory Platform
+# DUKAFLOW
+### Smart Business Management for Small Businesses
 
-**Tagline:** *Track. Sell. Grow.*  
-**Founder:** Abdikani Mohamed Abdille
+**Track. Sell. Grow.**
 
-DukaFlow is a full-stack, multilingual, multi-currency Business Management System (BMS), Point of Sale (POS), inventory controller, customer credit/debt ledger, supplier & purchase tracker, expense manager, and financial analytics platform built for retail shops, supermarkets, pharmacies, hardware stores, wholesale traders, and service businesses.
+DukaFlow is a business management platform designed to help small businesses manage their daily operations in one place.
+
+From inventory management and sales tracking to customer management and business analytics, DukaFlow aims to make business management simpler, smarter, and more accessible.
+
+**Founded by:** Abdikani Mohamed Abdille
 
 ---
-
 ## Core Architecture
 
 - **Frontend:** React 19, TypeScript, Vite, Tailwind CSS v4, React Router, TanStack Query, Recharts, `lucide-react`, `@zxing/browser` (camera barcode scanner), `jsbarcode`, `qrcode`, `jspdf` (PDF receipts & financial statements), and `xlsx` (Excel & CSV exports).
